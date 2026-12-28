@@ -30,3 +30,24 @@ print(values)
 values2 = [(num1, num2) for num1 in range(0, 2) for num2 in range(6, 8)]
 
 print(values2)
+
+
+
+# Nested list comprehensions
+
+matrix = [[col for col in range(5)] for row in range(5)]
+
+for row in matrix:
+    print(row)
+
+
+
+# Conditionals in comprehensions
+
+values = [num ** 2 for num in range(10) if num % 2 == 0]
+
+print(values)
+
+values2 = [num ** 2  if num % 2 == 0 else 0 for num in range(10)]
+
+print(values2)
